@@ -1,9 +1,5 @@
 # Setting Up Modules
 
-
-
-
-
 In a terminal run python
 
 Then
@@ -23,7 +19,7 @@ I’ve setup a repository on your GitHub
 
 So you’ll need to clone this 
 
-> git clone https://github.com/lucyatodd/pymodules.git
+`> git clone https://github.com/lucyatodd/pymodules.git`
 
 I’ve cloned it under /Development/python
 
@@ -33,13 +29,13 @@ PastedGraphic-2.png
 
 You’ll now need to edit your .bash_profile 
 
-> cd ~/
+`> cd ~/`
 
 make a backup
 
-> cp .bash_profile .bash_profile.save.1
+`> cp .bash_profile .bash_profile.save.1`
 
-> nano .bash_profile 
+`> nano .bash_profile `
 
 and add this, well not quite this
 
@@ -51,10 +47,10 @@ And you need a path to our pymodules directory
 
 Once you’ve edited you’re .bash_profile you can reactivate it to get the changes to take effect
 
-> source ~/.bash_profile
+`> source ~/.bash_profile`
 
 To check that you now have PYTHONPATH variable
 
-> env | grep PYTHON
+`> env | grep PYTHON`
 
 and that’s it.!
