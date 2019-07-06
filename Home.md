@@ -1,14 +1,17 @@
 Welcome to the pymodules wiki!
 
-![](https://previews.dropbox.com/p/thumb/AAex-oqZJqMMO71Sfs99fafbDgSK27OiQEHxzx7INgI4Cc6TgeixedmgGABOzoTOEHcTP_Miflp2qeUCJyyJPeNjgbXkrYhXpBuuQ6EZWW7lckEufJDeZVQUvkq9csTbciX5tyS9EgMfOgcNpQ4BXKFSYe7OxQXPtkRTZ4aocYivQg-RHnhMHwLsd9KWJPcvlDTS3ZXFdJ_r16bh_arV6I9YghsY8swJ7ADqYXDrsLteKaxsFwigVBLS4oS9e6nm-OMzBTdj02cWbBIxYDTalay1NvI_jnM3nx4u9mmvYTHEkrjgGw0j5KnaxKBPhRtxkBTndDFDSOyY2l1CGPZKmc2NXDcVROBAWqgeclcVyP_Du2HDFKnte3a5hkUOGlo1okNZ8w6Pkq_7DrOo3Hw6hiFy89UDGI-EyT3IdjhD2NAuUwXxoOd8bIVwxeBYrr_R9H1MOlpmKre_8rE2H03BaD70/p.png?fv_content=true&size_mode=5)
+
 
 In a terminal run python
 
 Then
->>> import sys
->>> print(sys.path)
 
-Which gives you your current 	PYTHONPATH
+`>>> import sys`
+
+`>>> print(sys.path)`
+
+Which gives you your current 	
+PYTHONPATH
 
 we want to add to this, so cut & paste it to a file vscode somewhere you’ll need it later
 
@@ -52,4 +55,4 @@ To check that you now have PYTHONPATH variable
 
 > env | grep PYTHON
 
-and that’s it.![import-sys](https://www.dropbox.com/s/wta1fbdsmsr2iay/import-sys.png?dl=0)
+and that’s it.!
