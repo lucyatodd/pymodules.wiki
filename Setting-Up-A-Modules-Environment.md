@@ -21,7 +21,9 @@ So you’ll need to clone this
 
 `> git clone https://github.com/lucyatodd/pymodules.git`
 
-I’ve cloned it under /Development/python
+I’ve cloned it under 
+
+`/Development/python`
 
 This may be where you keep your project too.
 
@@ -41,7 +43,9 @@ and add this, well not quite this
 
 PastedGraphic-4.png
 
-You’ll need the paths that came out of >>> print(sys.path)
+You’ll need the paths that came out of
+
+`>>> print(sys.path)`
 
 And you need a path to our pymodules directory
 
